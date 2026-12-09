@@ -41,7 +41,7 @@ inline std::filesystem::path GetGamePath()
 // MigrateUserFolders (user/paths.cpp, first thing at startup) renames an old
 // folder; where that fails, the old one is used as it is.
 #ifdef __APPLE__
-inline constexpr const char* kUserFolderName = "SpeedBreaker";
+inline constexpr const char* kUserFolderName = "Need For Speed Most Wanted";
 #elif defined(_WIN32)
 inline constexpr const char* kUserFolderName = "SpeedBreaker";
 #else

@@ -3989,7 +3989,7 @@ void main()
         // portrait when a keyboard shows or hides (ios_ui.h).
         platform::ios::PrepareOrientation();
 #endif
-        s_window = SDL_CreateWindow("SpeedBreaker", windowW, windowH,
+        s_window = SDL_CreateWindow("Need For Speed Most Wanted", windowW, windowH,
             SDL_WINDOW_VULKAN | SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIGH_PIXEL_DENSITY | (startFullscreen ? SDL_WINDOW_FULLSCREEN : 0));
         if (!s_window)
         {

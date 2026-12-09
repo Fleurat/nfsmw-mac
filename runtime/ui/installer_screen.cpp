@@ -346,7 +346,7 @@ namespace ui
 #ifdef __APPLE__
             if (!gameMode)
                 return install::FolderPickerHint(false, true, false, bundle.extension() == ".app"
-                    ? ShellPath(bundle / "Contents/MacOS/SpeedBreaker") : std::string("SpeedBreaker"), image);
+                    ? ShellPath(bundle / "Contents/MacOS/Need For Speed Most Wanted") : std::string("SpeedBreaker"), image);
 #elif defined(_WIN32)
             // A Command Prompt's quoting, and SpeedBreaker.exe.
             (void)gameMode;
@@ -1022,7 +1022,7 @@ namespace ui
             ImGui::End();
             return;
         }
-        TitleText("SpeedBreaker");
+        TitleText("Need For Speed Most Wanted");
         ImGui::TextDisabled("First-time setup for Need for Speed: Most Wanted (Xbox 360)");
         ImGui::Spacing();
         ImGui::Separator();
